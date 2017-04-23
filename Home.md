@@ -1,5 +1,5 @@
 Here is a quick list of the technologies / tools used:
 
-Postman  
+ - Postman  
 
-Entity Framework DBCommandInterception (so as to automatically inspect the EF-generated SQL queries)
+ - Entity Framework DBCommandInterception (so as to automatically inspect the EF-generated SQL queries)
